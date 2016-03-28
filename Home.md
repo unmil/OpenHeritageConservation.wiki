@@ -1,0 +1,1 @@
+The Open Heritage Conservation project is developing a CIDOC-CRM-compliant schema and a usable web interface to record the conservation efforts and findings at the Alamo with a goal of making our outcomes useful for other heritage conservation sites.
